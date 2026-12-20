@@ -1,0 +1,15 @@
+config_version=5
+[application]
+config/name="Sunset architecture render"
+run/main_scene="res://test.tscn"
+[display]
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/size/viewport_width=1366
+window/size/viewport_height=768
+window/size/window_width_override=640
+window/size/window_height_override=360
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+anti_aliasing/quality/msaa_3d=2

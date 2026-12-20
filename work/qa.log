@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 4.6 (Core Profile) Mesa 26.3.2-arch3.2 - Compatibility - Using Device: Intel - Mesa Intel(R) UHD Graphics 620 (WHL GT2)
+
+Ready at 8303 ms
+Battery true  Mode 0
+final_title (885, 497) scale 1.0 11117 fps 1.0 draws 95
+start_view (885, 497) scale 1.0 11615 fps 2.0 draws 221
+BENCH drive 44.9973530968767 fps, 1.88921633333333 s sim, (-496.65, 224.4596)  v=25.0411616568573
+final_drive (885, 497) scale 1.0 14283 fps 45.0 draws 199
+BENCH chase 45.0909090909091 fps, (-496.65, 187.8281) v=18.980471770411

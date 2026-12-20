@@ -1,0 +1,31 @@
+
+func snap(label):
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var img=get_viewport().get_texture().get_image()
+	img.save_png("/home/omar/Documents/Codex/2026-12-20/ma/work/"+label+".png")
+	print(label, " ", img.get_size(), " scale ",get_viewport().scaling_3d_scale, " ",Time.get_ticks_msec()," fps ", Engine.get_frames_per_second()," draws ", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME))
+
+func test_drive():
+	print("Battery ", battery,"  Mode ", quality_live)
+	await snap("final_title")
+	play(true)
+	await snap("start_view")
+	var key=InputEventKey.new()
+	key.physical_keycode=KEY_W
+	key.pressed=true
+	Input.parse_input_event(key)
+	for i in 12:await get_tree().process_frame
+	var measured=Time.get_ticks_msec()
+	var start_t=t
+	for i in 85: await get_tree().process_frame
+	print("BENCH drive ",85000./(Time.get_ticks_msec()-measured)," fps, ",t-start_t," s sim, ",pos,"  v=",speed)
+	await snap("final_drive")
+	key.pressed=false
+	Input.parse_input_event(key)
+	wanted(2)
+	for i in 9: await get_tree().process_frame
+	measured=Time.get_ticks_msec()
+	for i in 62: await get_tree().process_frame
+	print("BENCH chase ",62000./(Time.get_ticks_msec()-measured)," fps, ",pos," v=",speed)
+	_quit()

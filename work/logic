@@ -1,0 +1,89 @@
+
+func expect(ok,label):
+	if not ok:
+		printerr("FAIL ",label)
+		get_tree().quit(2)
+		return
+	print("PASS ",label)
+
+func test_drive():
+	set_process(false)
+	var starting=pos
+	play(true)
+	for i in 92:_drive(.025,0.,1.)
+	expect(speed>24. and pos.y<starting.y-29,"Driving and acceleration")
+	for i in 77:_drive(.025,.9,-1. if speed>1. else 0.)
+	expect(abs(speed)<1 and yaw>.5,"Steering and braking")
+	interact()
+	expect(vehicle==null and streets.player.visible,"On foot")
+	interact()
+	expect(vehicle!=null and not streets.player.visible,"Return to car")
+	pos=Vector2(-407,162)
+	yaw=0.
+	reset_driving()
+	speed=27.
+	for i in 38:_drive(.025,0.,1.)
+	expect(alt>3. and pos.y<148,"Stunt jump")
+	recover()
+	clear_heat()
+	pos=START
+	yaw=0.
+	vehicle.p=pos
+	interact()
+	cam_angle=0.
+	var target=streets.spawn(pos+Vector2(0,-8),0.,1,Color.RED)
+	target.traffic=true
+	streets.pulse()
+	expect(target.stun>0 and heat>0,"EMP and heat")
+	pos=target.p
+	interact()
+	expect(vehicle!=null and vehicle.kind==1,"Take over vehicle")
+	streets.step(.016,3.)
+	expect(streets.cops.size()>0,"Patrol dispatch")
+	var cop=streets.cops[0]
+	var diff=cop.p.distance_to(pos)
+	for i in 38:streets._pursue(cop,.03,cop.p.distance_to(pos))
+	expect(cop.p.distance_to(pos)<diff,"Pursuit closes distance")
+	grace=0.
+	for i in 225:streets._police(.033,155.)
+	expect(heat==0 and streets.cops.size()==0,"Lost pursuit")
+	wanted(2)
+	for i in 116:
+		if heat==0:break
+		streets._police(.033,2.)
+	expect(heat==0 and capture==0 and job==0,"Busted and restarted")
+	var expected=0
+	for j in JOBS.size():
+		expect(job==j,"Start job "+str(j+1))
+		for goal in JOBS[j][3]:
+			pos=goal[0]
+			expect(not city.solid(pos,.43),"Open checkpoint "+str(pos))
+			if vehicle!=null:vehicle.p=pos
+			if goal.size()>2 and goal[2]=="foot":
+				speed=0.
+				interact()
+				pos=goal[0]
+			if goal.size()>2 and goal[2]=="clean":clear_heat()
+			_progress(.016)
+			if vehicle==null:
+				interact()
+				expect(vehicle!=null,"Leave pickup on wheels")
+		expected+=JOBS[j][2]
+		expect(save_job==j+1 and cash>=expected,"Job completion and pay "+str(j+1))
+	expect(job==-1 and heat==0,"Campaign complete")
+	speed=0.
+	open_garage()
+	menu=1
+	choose(1)
+	choose()
+	menu=2
+	choose()
+	close_garage()
+	expect(paint==1 and tuning==1 and mode=="play","Garage purchase and return")
+	begin_job(1,true)
+	countdown=.005
+	_progress(.01)
+	expect(stage==0 and countdown==85.,"Timed restart")
+	for i in 3: sound.radio()
+	expect(sound.station()=="Off","Radio cycle")
+	_quit()

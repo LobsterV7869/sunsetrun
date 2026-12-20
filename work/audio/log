@@ -1,0 +1,121 @@
+WorkerThreadPool: 8 threads, 2 max low-priority.
+Godot Engine v4.8.stable.arch_linux.6b1d9928d (2026-12-10 10:22:37 UTC) - https://godotengine.org
+TextServer: Added interface "Dummy" (dummy)
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)" (advanced)
+SDL: Init OK!
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)" (advanced).
+TextureStreaming settings: enabled=0, budget_mb=512, min_lod=0, max_lod=3
+CORE API HASH: 1042805133
+EDITOR API HASH: 4070343878
+Loading resource: res://check.gd remapped: res://check.gd
+Completed load for: 'res://check.gd' remapped 'res://check.gd' at thread -1
+SceneTreeFTI: traversal method DEFAULT
+Loaded system CA certificates
+Loading resource: res://audio/motor.ogg remapped: res://audio/motor.ogg
+Loading resource: res://.godot/imported/motor.ogg-7f2adfaa2cb1829833daf09679850145.oggvorbisstr remapped: res://.godot/imported/motor.ogg-7f2adfaa2cb1829833daf09679850145.oggvorbisstr
+Completed load for: 'res://audio/motor.ogg' remapped 'res://audio/motor.ogg' at thread -1
+Loading resource: res://audio/rev.ogg remapped: res://audio/rev.ogg
+Loading resource: res://.godot/imported/rev.ogg-9826a45c690250108ab62f80aa3c033a.oggvorbisstr remapped: res://.godot/imported/rev.ogg-9826a45c690250108ab62f80aa3c033a.oggvorbisstr
+Completed load for: 'res://audio/rev.ogg' remapped 'res://audio/rev.ogg' at thread -1
+Loading resource: res://audio/skid.ogg remapped: res://audio/skid.ogg
+Loading resource: res://.godot/imported/skid.ogg-f546762698e433074668bda7570f884e.oggvorbisstr remapped: res://.godot/imported/skid.ogg-f546762698e433074668bda7570f884e.oggvorbisstr
+Completed load for: 'res://audio/skid.ogg' remapped 'res://audio/skid.ogg' at thread -1
+Loading resource: res://audio/road.ogg remapped: res://audio/road.ogg
+Loading resource: res://.godot/imported/road.ogg-4e430b5bb11c757b94798d5d8d96e493.oggvorbisstr remapped: res://.godot/imported/road.ogg-4e430b5bb11c757b94798d5d8d96e493.oggvorbisstr
+Completed load for: 'res://audio/road.ogg' remapped 'res://audio/road.ogg' at thread -1
+Loading resource: res://audio/street.ogg remapped: res://audio/street.ogg
+Loading resource: res://.godot/imported/street.ogg-a7c2f3464506de45449e00b2d189fd35.oggvorbisstr remapped: res://.godot/imported/street.ogg-a7c2f3464506de45449e00b2d189fd35.oggvorbisstr
+Completed load for: 'res://audio/street.ogg' remapped 'res://audio/street.ogg' at thread -1
+Loading resource: res://audio/siren.ogg remapped: res://audio/siren.ogg
+Loading resource: res://.godot/imported/siren.ogg-22fae5d0a1f26ed676ed2bec3bfc5253.oggvorbisstr remapped: res://.godot/imported/siren.ogg-22fae5d0a1f26ed676ed2bec3bfc5253.oggvorbisstr
+Completed load for: 'res://audio/siren.ogg' remapped 'res://audio/siren.ogg' at thread -1
+Loading resource: res://audio/horn.ogg remapped: res://audio/horn.ogg
+Loading resource: res://.godot/imported/horn.ogg-003d65aca66034d23c2f3535d24a285f.oggvorbisstr remapped: res://.godot/imported/horn.ogg-003d65aca66034d23c2f3535d24a285f.oggvorbisstr
+Completed load for: 'res://audio/horn.ogg' remapped 'res://audio/horn.ogg' at thread -1
+Loading resource: res://audio/crash.ogg remapped: res://audio/crash.ogg
+Loading resource: res://.godot/imported/crash.ogg-b3ff31cec8bce8b07f627cb5c2c60092.oggvorbisstr remapped: res://.godot/imported/crash.ogg-b3ff31cec8bce8b07f627cb5c2c60092.oggvorbisstr
+Completed load for: 'res://audio/crash.ogg' remapped 'res://audio/crash.ogg' at thread -1
+Loading resource: res://audio/boost.ogg remapped: res://audio/boost.ogg
+Loading resource: res://.godot/imported/boost.ogg-4de77e69a9b26d4fca151fbe71693ac5.oggvorbisstr remapped: res://.godot/imported/boost.ogg-4de77e69a9b26d4fca151fbe71693ac5.oggvorbisstr
+Completed load for: 'res://audio/boost.ogg' remapped 'res://audio/boost.ogg' at thread -1
+Loading resource: res://audio/pickup.ogg remapped: res://audio/pickup.ogg
+Loading resource: res://.godot/imported/pickup.ogg-368a7cb3696e015181320c8fd855399d.oggvorbisstr remapped: res://.godot/imported/pickup.ogg-368a7cb3696e015181320c8fd855399d.oggvorbisstr
+Completed load for: 'res://audio/pickup.ogg' remapped 'res://audio/pickup.ogg' at thread -1
+Loading resource: res://audio/success.ogg remapped: res://audio/success.ogg
+Loading resource: res://.godot/imported/success.ogg-a4a102ca700b6f471b4397deac8753df.oggvorbisstr remapped: res://.godot/imported/success.ogg-a4a102ca700b6f471b4397deac8753df.oggvorbisstr
+Completed load for: 'res://audio/success.ogg' remapped 'res://audio/success.ogg' at thread -1
+Loading resource: res://audio/door.ogg remapped: res://audio/door.ogg
+Loading resource: res://.godot/imported/door.ogg-44d67c0d00779554405e4af6079566af.oggvorbisstr remapped: res://.godot/imported/door.ogg-44d67c0d00779554405e4af6079566af.oggvorbisstr
+Completed load for: 'res://audio/door.ogg' remapped 'res://audio/door.ogg' at thread -1
+Loading resource: res://audio/busted.ogg remapped: res://audio/busted.ogg
+Loading resource: res://.godot/imported/busted.ogg-9759bb3aef1b01d3be35e17391eaf03c.oggvorbisstr remapped: res://.godot/imported/busted.ogg-9759bb3aef1b01d3be35e17391eaf03c.oggvorbisstr
+Completed load for: 'res://audio/busted.ogg' remapped 'res://audio/busted.ogg' at thread -1
+Loading resource: res://audio/click.ogg remapped: res://audio/click.ogg
+Loading resource: res://.godot/imported/click.ogg-40bdfdcc440f0a5363b387c1efbb4f28.oggvorbisstr remapped: res://.godot/imported/click.ogg-40bdfdcc440f0a5363b387c1efbb4f28.oggvorbisstr
+Completed load for: 'res://audio/click.ogg' remapped 'res://audio/click.ogg' at thread -1
+Loading resource: res://audio/pulse.ogg remapped: res://audio/pulse.ogg
+Loading resource: res://.godot/imported/pulse.ogg-5a4df16ec2702c7af813f367e38506d1.oggvorbisstr remapped: res://.godot/imported/pulse.ogg-5a4df16ec2702c7af813f367e38506d1.oggvorbisstr
+Completed load for: 'res://audio/pulse.ogg' remapped 'res://audio/pulse.ogg' at thread -1
+Loading resource: res://audio/step1.ogg remapped: res://audio/step1.ogg
+Loading resource: res://.godot/imported/step1.ogg-37af13ce54015df977c467f14535c391.oggvorbisstr remapped: res://.godot/imported/step1.ogg-37af13ce54015df977c467f14535c391.oggvorbisstr
+Completed load for: 'res://audio/step1.ogg' remapped 'res://audio/step1.ogg' at thread -1
+Loading resource: res://audio/step2.ogg remapped: res://audio/step2.ogg
+Loading resource: res://.godot/imported/step2.ogg-388af4ef11111a8660169ece2da843fb.oggvorbisstr remapped: res://.godot/imported/step2.ogg-388af4ef11111a8660169ece2da843fb.oggvorbisstr
+Completed load for: 'res://audio/step2.ogg' remapped 'res://audio/step2.ogg' at thread -1
+Loading resource: res://audio/step3.ogg remapped: res://audio/step3.ogg
+Loading resource: res://.godot/imported/step3.ogg-d23952163c0f9e95c511f54358768138.oggvorbisstr remapped: res://.godot/imported/step3.ogg-d23952163c0f9e95c511f54358768138.oggvorbisstr
+Completed load for: 'res://audio/step3.ogg' remapped 'res://audio/step3.ogg' at thread -1
+Loading resource: res://audio/afterglow.ogg remapped: res://audio/afterglow.ogg
+Loading resource: res://.godot/imported/afterglow.ogg-1211986081e2b8b6141b5f0d5b7b7740.oggvorbisstr remapped: res://.godot/imported/afterglow.ogg-1211986081e2b8b6141b5f0d5b7b7740.oggvorbisstr
+Completed load for: 'res://audio/afterglow.ogg' remapped 'res://audio/afterglow.ogg' at thread -1
+Loading resource: res://audio/fastlane.ogg remapped: res://audio/fastlane.ogg
+Loading resource: res://.godot/imported/fastlane.ogg-626e1e0c3cebf2ce30f1605f1979dfe1.oggvorbisstr remapped: res://.godot/imported/fastlane.ogg-626e1e0c3cebf2ce30f1605f1979dfe1.oggvorbisstr
+Completed load for: 'res://audio/fastlane.ogg' remapped 'res://audio/fastlane.ogg' at thread -1
+76.8000030517578
+61.439998626709
+Afterglow
+Fast Lane
+Off
+OK
+WARNING: 20 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 10 resources still in use at exit.
+   at: clear (core/io/resource.cpp:817)
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
+Leaked instance: OggPacketSequence:9223372064537183736 - Reference count: 3
+Leaked instance: AudioStreamOggVorbis:9223372064553960953 - Reference count: 1
+Leaked instance: OggPacketSequence:9223372064822396412 - Reference count: 3
+Leaked instance: AudioStreamOggVorbis:9223372064839173629 - Reference count: 1
+Leaked instance: OggPacketSequence:9223372065107609088 - Reference count: 3
+Leaked instance: AudioStreamOggVorbis:9223372065124386305 - Reference count: 1
+Leaked instance: OggPacketSequence:9223372065392821764 - Reference count: 3
+Leaked instance: AudioStreamOggVorbis:9223372065409598981 - Reference count: 1
+Leaked instance: OggPacketSequence:9223372065963247116 - Reference count: 3
+Leaked instance: AudioStreamOggVorbis:9223372065980024333 - Reference count: 1
+Leaked instance: AudioStreamPlaybackOggVorbis:9223372071315179152 - Reference count: 1
+Leaked instance: OggPacketSequencePlayback:9223372071331956369 - Reference count: 1
+Leaked instance: AudioStreamPlaybackOggVorbis:9223372071348733586 - Reference count: 1
+Leaked instance: OggPacketSequencePlayback:9223372071365510803 - Reference count: 1
+Leaked instance: AudioStreamPlaybackOggVorbis:9223372071382288020 - Reference count: 1
+Leaked instance: OggPacketSequencePlayback:9223372071399065237 - Reference count: 1
+Leaked instance: AudioStreamPlaybackOggVorbis:9223372077422085782 - Reference count: 1
+Leaked instance: OggPacketSequencePlayback:9223372077438862999 - Reference count: 1
+Leaked instance: AudioStreamPlaybackOggVorbis:9223372071466174105 - Reference count: 1
+Leaked instance: OggPacketSequencePlayback:9223372071482951322 - Reference count: 1
+Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).
+Resource still in use: res://audio/motor.ogg::OggPacketSequence_v6hfs (OggPacketSequence)
+Resource still in use: res://audio/motor.ogg (AudioStreamOggVorbis)
+Resource still in use: res://audio/rev.ogg::OggPacketSequence_4tuex (OggPacketSequence)
+Resource still in use: res://audio/rev.ogg (AudioStreamOggVorbis)
+Resource still in use: res://audio/skid.ogg::OggPacketSequence_7nrvi (OggPacketSequence)
+Resource still in use: res://audio/skid.ogg (AudioStreamOggVorbis)
+Resource still in use: res://audio/road.ogg::OggPacketSequence_elwig (OggPacketSequence)
+Resource still in use: res://audio/road.ogg (AudioStreamOggVorbis)
+Resource still in use: res://audio/siren.ogg::OggPacketSequence_mp24p (OggPacketSequence)
+Resource still in use: res://audio/siren.ogg (AudioStreamOggVorbis)
+Orphan StringName: Master (static: 0, total: 10)
+StringName: 1 unclaimed string names at exit.

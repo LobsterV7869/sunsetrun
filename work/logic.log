@@ -1,0 +1,52 @@
+Godot Engine v4.8.stable.arch_linux.6b1d9928d (2026-12-10 10:22:37 UTC) - https://godotengine.org
+
+Ready at 3274 ms
+PASS Driving and acceleration
+PASS Steering and braking
+PASS On foot
+PASS Return to car
+PASS Stunt jump
+PASS EMP and heat
+PASS Take over vehicle
+PASS Patrol dispatch
+PASS Pursuit closes distance
+PASS Lost pursuit
+PASS Busted and restarted
+PASS Start job 1
+PASS Open checkpoint (-497.0, 105.0)
+PASS Open checkpoint (-300.0, 0.0)
+PASS Open checkpoint (0.0, -100.0)
+PASS Job completion and pay 1
+PASS Start job 2
+PASS Open checkpoint (0.0, -300.0)
+PASS Open checkpoint (200.0, -300.0)
+PASS Open checkpoint (200.0, 0.0)
+PASS Open checkpoint (200.0, 300.0)
+PASS Open checkpoint (400.0, 300.0)
+PASS Job completion and pay 2
+PASS Start job 3
+PASS Open checkpoint (450.0, 387.0)
+PASS Leave pickup on wheels
+PASS Open checkpoint (300.0, 400.0)
+PASS Open checkpoint (-100.0, 400.0)
+PASS Job completion and pay 3
+PASS Start job 4
+PASS Open checkpoint (-300.0, 400.0)
+PASS Open checkpoint (-400.0, 100.0)
+PASS Open checkpoint (-500.0, -300.0)
+PASS Job completion and pay 4
+PASS Start job 5
+PASS Open checkpoint (-500.0, -500.0)
+PASS Open checkpoint (-100.0, -500.0)
+PASS Open checkpoint (-100.0, -100.0)
+PASS Open checkpoint (-300.0, -100.0)
+PASS Open checkpoint (-300.0, 200.0)
+PASS Open checkpoint (-497.0, 200.0)
+PASS Open checkpoint (-497.0, 450.0)
+PASS Job completion and pay 5
+PASS Campaign complete
+PASS Garage purchase and return
+PASS Timed restart
+PASS Radio cycle
+WARNING: 40 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

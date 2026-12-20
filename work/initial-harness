@@ -1,0 +1,45 @@
+
+func snap(label):
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var img=get_viewport().get_texture().get_image()
+	img.save_png("/home/omar/Documents/Codex/2026-12-20/ma/work/"+label+".png")
+	print(label, " ", img.get_size(), " scale ",get_viewport().scaling_3d_scale, " ",Time.get_ticks_msec()," fps ", Engine.get_frames_per_second()," draws ", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME))
+
+func test_drive():
+	await snap("title")
+	play(true)
+	await snap("drive")
+	for i in 45:await get_tree().process_frame
+	interact()
+	await snap("onfoot")
+	previous="play"
+	change_screen("map")
+	await snap("map")
+	back()
+	interact()
+	open_garage()
+	await snap("garage")
+	close_garage()
+	change_screen("pause")
+	await snap("pause")
+	back()
+	var key=InputEventKey.new()
+	key.physical_keycode=KEY_W
+	key.pressed=true
+	Input.parse_input_event(key)
+	for i in 145:await get_tree().process_frame
+	await snap("drive2")
+	key.pressed=false
+	Input.parse_input_event(key)
+	wanted(2)
+	for i in 65:await get_tree().process_frame
+	await snap("chase")
+	pos=Vector2(3.4,79)
+	yaw=0
+	cam_angle=0
+	speed=4.
+	await snap("town")
+	for i in 89:await get_tree().process_frame
+	await snap("town2")
+	_quit()
